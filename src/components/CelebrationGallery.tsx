@@ -225,28 +225,22 @@ export const CelebrationGallery: React.FC<CelebrationGalleryProps> = ({ onRestar
                   </div>
                 )
               ) : currentTab.id === 'kisses' ? (
-                // TAB 2: Kisses Scene Role Reversal
+                // TAB 2: Kisses Scene
                 <div className="relative w-full h-full flex flex-col items-center justify-center">
                   <img
                     src={isClicked && currentTab.clickedGif ? currentTab.clickedGif : currentTab.gif}
                     alt={displayTitle}
                     className="w-full h-full object-contain p-1"
                   />
-                  <div className="absolute top-2 left-3 bg-rose-500 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full shadow-md">
-                    {isClicked ? 'Role Reversed: Gori kissing Omkar 💋' : 'Omkar kissing Gori 💋'}
-                  </div>
                 </div>
               ) : currentTab.id === 'hugs' ? (
-                // TAB 3: Hugs Scene Role Reversal
+                // TAB 3: Hugs Scene
                 <div className="relative w-full h-full flex flex-col items-center justify-center">
                   <img
                     src={isClicked && currentTab.clickedGif ? currentTab.clickedGif : currentTab.gif}
                     alt={displayTitle}
                     className="w-full h-full object-contain p-1"
                   />
-                  <div className="absolute top-2 left-3 bg-pink-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full shadow-md">
-                    {isClicked ? 'Gori hugging Omkar 🫂💖' : 'Omkar hugging Gori 🫂'}
-                  </div>
                 </div>
               ) : currentTab.id === 'treats' ? (
                 // TAB 4: Treats Scene with Dairy Milk (Fruit & Nut)

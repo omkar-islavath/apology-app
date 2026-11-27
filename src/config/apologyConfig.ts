@@ -115,7 +115,7 @@ export const CONFIG: ApologyConfig = {
       clickedGif: asset('gifs/bubu-kiss-dudu.gif'),
       actionButtonText: 'Send a Smooch back to Dudu 💖',
       clickedButtonText: 'Send more smooches! 💋',
-      reverseTitle: 'Role Reversed! Bubu kisses Dudu! 💋🥰',
+      reverseTitle: 'Bubu kisses Dudu! 💋🥰',
       reverseSubtitle: 'Gori gave sweet kisses right back to Omkar on his cheek!',
       actionReaction: 'Smooch delivered right back to Dudu! 🥰💋',
       clickedReaction: 'Million kisses back! Dudu is blushing red! 😳💋',
