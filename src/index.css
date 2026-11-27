@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-handwriting: 'Caveat', 'Comic Sans MS', cursive;
+  --color-cream: #FFFDF9;
+  --color-blush: #FFEAE4;
+  --color-peach: #FED7C3;
+  --color-coral: #FF7B72;
+  --color-coral-dark: #E05D55;
+  --color-coral-light: #FF9B94;
+}
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFFDF9;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100%;
+    min-height: 100dvh;
+    touch-action: manipulation;
+  }
+}
+
+.font-handwriting {
+  font-family: 'Caveat', 'Comic Sans MS', cursive;
+}
+
+/* 3D transform utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Stamp effect */
+.claimed-stamp {
+  font-family: 'Caveat', cursive;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  border-width: 3px;
+  border-style: dashed;
+  box-shadow: 0 0 0 2px currentColor;
+  mask-image: radial-gradient(circle, rgba(0, 0, 0, 0.9) 70%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+/* Subtle SVG paper noise overlay */
+.bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+/* Safe area insets for mobile edge devices */
+.safe-p-bottom {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.safe-p-top {
+  padding-top: max(1rem, env(safe-area-inset-top));
+}
