@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CONFIG } from '../config/apologyConfig';
+import { asset } from '../utils/assets';
 import { sound } from '../utils/sound';
 import { triggerHaptic } from '../utils/haptics';
 import { triggerSealConfetti } from '../utils/confetti';
@@ -187,7 +188,7 @@ export const CelebrationGallery: React.FC<CelebrationGalleryProps> = ({ onRestar
                         Forgive me Gori? 🥺
                       </div>
                       <img
-                        src={currentTab.duduKneelGif || '/gifs/dudu-kneel-hands.gif'}
+                        src={currentTab.duduKneelGif || asset('gifs/dudu-kneel-hands.gif')}
                         alt="Dudu on knees begging"
                         className="w-28 h-28 sm:w-32 sm:h-32 object-contain"
                       />
@@ -203,7 +204,7 @@ export const CelebrationGallery: React.FC<CelebrationGalleryProps> = ({ onRestar
                         Convince me! 😤
                       </div>
                       <img
-                        src={currentTab.bubuFacingGif || '/gifs/bubu-arms-crossed.gif'}
+                        src={currentTab.bubuFacingGif || asset('gifs/bubu-arms-crossed.gif')}
                         alt="Bubu standing in front"
                         className="w-28 h-28 sm:w-32 sm:h-32 object-contain"
                       />
@@ -214,7 +215,7 @@ export const CelebrationGallery: React.FC<CelebrationGalleryProps> = ({ onRestar
                   // After click: Bubu happily patting Dudu's head!
                   <div className="relative w-full h-full flex flex-col items-center justify-center">
                     <img
-                      src={currentTab.pattingGif || '/gifs/dudu-bubu-pat.gif'}
+                      src={currentTab.pattingGif || asset('gifs/dudu-bubu-pat.gif')}
                       alt="Bubu patting Dudu head"
                       className="w-full h-full object-contain p-1"
                     />
@@ -270,7 +271,7 @@ export const CelebrationGallery: React.FC<CelebrationGalleryProps> = ({ onRestar
                           className="flex flex-col items-center"
                         >
                           <img
-                            src="/dairymilk-fruit-and-nut.png"
+                            src={currentTab.dairyMilkImage || asset('dairymilk-fruit-and-nut.png')}
                             alt="Dairy Milk Fruit and Nut"
                             className="w-32 sm:w-36 drop-shadow-xl hover:scale-105 transition-transform"
                           />
@@ -287,7 +288,7 @@ export const CelebrationGallery: React.FC<CelebrationGalleryProps> = ({ onRestar
                         <span>Dairy Milk Given to Gori! 🍫😋</span>
                       </div>
                       <img
-                        src={currentTab.clickedGif || '/gifs/bubu-eating-treat.gif'}
+                        src={currentTab.clickedGif || asset('gifs/bubu-eating-treat.gif')}
                         alt="Bubu eating Dairy Milk treat"
                         className="w-full h-full object-contain p-2"
                       />
@@ -297,7 +298,7 @@ export const CelebrationGallery: React.FC<CelebrationGalleryProps> = ({ onRestar
                         className="absolute bottom-2 right-2 bg-white/95 rounded-xl p-1 shadow-lg border border-purple-200"
                       >
                         <img
-                          src="/dairymilk-fruit-and-nut.png"
+                          src={currentTab.dairyMilkImage || asset('dairymilk-fruit-and-nut.png')}
                           alt="Dairy Milk Bar"
                           className="w-16 drop-shadow-sm"
                         />
@@ -327,7 +328,7 @@ export const CelebrationGallery: React.FC<CelebrationGalleryProps> = ({ onRestar
                         <span>Dudu kissing Bubu on head • Bubu emotional 🥺💕</span>
                       </div>
                       <img
-                        src={currentTab.clickedGif || '/gifs/kiss-head-bed.gif'}
+                        src={currentTab.clickedGif || asset('gifs/kiss-head-bed.gif')}
                         alt="Dudu kissing Bubu on head emotional"
                         className="w-full h-full object-contain p-1"
                       />
